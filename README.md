@@ -1,3 +1,5 @@
+
+
 # vite-plugin-userscript
 
 ## Get Started
@@ -51,7 +53,7 @@ metablock({
   order: ['name', 'description', 'namespace', '...', 'grant'],
 
   // the action when meet invalid meta
-  errorLevel: 'warn'
+  errorLevel: 'warn',
 
   // append metablock to which output files
   applyTo: /[.]user[.]js$/
